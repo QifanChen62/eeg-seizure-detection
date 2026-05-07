@@ -1,0 +1,3 @@
+model,train_samples,test_samples,train_seizure_windows,train_non_seizure_windows,test_seizure_windows,test_non_seizure_windows,accuracy,precision,recall,f1,predicted_seizure_windows
+Baseline A: StandardScaler + Balanced LogisticRegression,3600,2381,42,3558,73,2308,0.9122217555648887,0.24814814814814815,0.9178082191780822,0.39067055393586003,270
+Baseline B: RandomForestClassifier,3600,2381,42,3558,73,2308,0.992440151196976,0.9661016949152542,0.7808219178082192,0.8636363636363636,59

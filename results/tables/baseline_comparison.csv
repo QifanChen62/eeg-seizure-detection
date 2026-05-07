@@ -1,0 +1,3 @@
+model,accuracy,precision,recall,f1,predicted_seizure_windows
+Baseline A: LogisticRegression,0.9888888888888889,0.0,0.0,0.0,0
+Baseline B: StandardScaler + Balanced LogisticRegression,0.95,0.18181818181818182,1.0,0.3076923076923077,11

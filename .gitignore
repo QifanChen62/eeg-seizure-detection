@@ -1,0 +1,17 @@
+data/raw/
+data/processed/
+*.edf
+*.seizures
+pycache/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+.mplconfig/
+results/logs/
+.venv/
+.Rhistory
+*.aux
+*.out
+*.log
+inspect_debug_*.txt

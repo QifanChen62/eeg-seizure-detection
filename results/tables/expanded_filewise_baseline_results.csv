@@ -1,0 +1,3 @@
+model,train_samples,test_samples,train_seizure_windows,train_non_seizure_windows,test_seizure_windows,test_non_seizure_windows,accuracy,precision,recall,f1,predicted_seizure_windows
+StandardScaler + Balanced LogisticRegression,18665,17831,42,18623,73,17758,0.9346082665021591,0.05241605241605242,0.8767123287671232,0.09891808346213292,1221
+RandomForestClassifier,18665,17831,42,18623,73,17758,0.9964107453311648,0.8,0.1643835616438356,0.2727272727272727,15
